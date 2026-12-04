@@ -643,5 +643,81 @@ Then tell the kids. Let them help decide what nothing looks like. One will want 
 You don't need a better plan for December. You need a little less of it.
 
 One weekend. Guard it like it's the most important thing on the calendar, because for them, it might be."""),
-]
 
+dict(slug="art-gifts-for-kids-5-to-10", kind="list", date="2026-12-04", short="Art gifts for kids",
+ title="Art Gifts for Kids 5 to 10 That Don't Wreck the Table",
+ desc="Ten art and craft gifts for kids who love to make things, picked for a big result and a small cleanup.",
+ body="""Every house has one. The kid who draws on the back of the homework, keeps the cardboard, and asks for tape like it's a basic need.
+
+Art gifts are easy to get wrong. Too babyish and it's done in ten minutes. Too fiddly and it needs you at the table the whole time. And some kits come with a cleanup that lasts longer than the fun.
+
+Every gift here passed one question: will they make something they're proud of, without the table looking like a crime scene after?
+
+## For the kid who paints
+
+Proper colours and real results, the kind that go on the fridge.
+
+[[funcils]]
+[[aqua-puffs]]
+
+## Big wow, small mess
+
+Art that looks impressive and wipes up in a minute.
+
+[[airbrush]]
+[[paint-by-sticker]]
+
+## Something to make, then keep
+
+They paint it, then it lives in their room for months.
+
+[[rock-painting]]
+[[moon-lamp]]
+
+## For the younger artist
+
+Shiny, sticky, satisfying, and nothing that needs a sink after.
+
+[[foil-fun]]
+[[suncatcher]]
+
+## When drawing isn't enough anymore
+
+For the kid who wants to build what they draw.
+
+[[3doodler]]
+[[mini-garden]]
+
+One small thing that helps more than any kit: give art its own corner. A tray, a jar of brushes, a stack of paper they can reach without asking. Kids make more when they don't have to set up first."""),
+
+dict(slug="open-one-gift-at-a-time", kind="note", date="2026-12-04",
+ title="Open One Gift at a Time",
+ desc="The pile under the tree can vanish in ten minutes. Slow it down, and the morning lasts longer than the wrapping.",
+ body="""You know the moment. Weeks of thinking, a cupboard full of hidden bags, and then Christmas morning, ten minutes of paper flying, and it's over.
+
+Nobody remembers who gave what. The kids are already asking what's next.
+
+## Try one at a time
+
+One person opens one gift. Everyone watches. Then the next person.
+
+That's it. It feels slow for the first round. By the third, something changes. The kids start watching each other's faces. Someone hands a gift to someone else and waits to see the reaction.
+
+## Why it works
+
+When it's a pile, a gift is just the next thing. When everyone is watching, it becomes a moment. And a kid who gets to give, and see someone open it, learns more about generosity than any talk you could give.
+
+It also means the gift gets looked at properly. Played with for a minute. Read on the back. Not tossed on the stack while the next paper is already tearing.
+
+## Try this today
+
+Decide the rule now, before the morning arrives, and tell the family. Kids take a rule better when it isn't sprung on them at 7am.
+
+Let the youngest pick who goes first. Keep a scrap of paper nearby and write down who gave what, so thank-you notes take five minutes in January, not a guessing game.
+
+## The small truth
+
+The best part of Christmas morning was never the stuff. It was everyone in one room, in pyjamas, with nowhere to be.
+
+Make that part last longer. The gifts will still be there."""),
+]
