@@ -720,4 +720,76 @@ Let the youngest pick who goes first. Keep a scrap of paper nearby and write dow
 The best part of Christmas morning was never the stuff. It was everyone in one room, in pyjamas, with nowhere to be.
 
 Make that part last longer. The gifts will still be there."""),
+dict(slug="travel-activities-for-kids", kind="list", date="2026-12-11", short="Travel activities for kids",
+ title="Screen-Free Travel Activities for Kids 5 to 10: Flights and Road Trips",
+ desc="Ten quiet, small, tray-table-sized things for a long flight or a long drive, and why each one made the bag.",
+ body="""The holiday trip is coming. The bags are half packed, and somewhere in the back of your mind is the question: what will they actually do for six hours?
+
+A tablet will cover some of it. It shouldn't have to cover all of it.
+
+Everything here passed three tests for the travel bag. Small enough for a backpack. Quiet enough that the row behind you stays friendly. And no tiny pieces that roll under the seat at 30,000 feet.
+
+## For busy hands
+
+The kid who can't sit still needs something to do with their fingers.
+
+[[tic-tac-toe-bolt]]
+[[super-slide]]
+
+## Fits on a tray table
+
+Puzzles that stay put when the plane bumps or the car turns.
+
+[[magnetic-tangrams]]
+[[wikki-stix]]
+
+## For the kid who draws
+
+Nothing to spill, nothing to sharpen.
+
+[[eoocoo-tablet]]
+[[pip-squeaks]]
+
+## Ears, not eyes
+
+Stories and music for the stretch when everyone needs to go quiet.
+
+[[yoto]]
+[[jbl-junior]]
+
+## At the gate, or the table at the other end
+
+Two games for the wait, the delay, and the restaurant where the food takes forever.
+
+[[spot-it]]
+[[shut-the-box]]
+
+One trick that helps more than any toy: pack these in a separate pouch, and don't hand it over at the start. Bring out one thing at a time, when the last one stops working. New beats more, every time."""),
+
+dict(slug="the-best-talks-happen-in-the-car", kind="note", date="2026-12-11",
+ title="The Best Talks Happen in the Car",
+ desc="Face to face, kids clam up. Side by side, looking out of a window, they start talking. Use the holiday drives.",
+ body="""Ask a kid how school was across the dinner table and you get one word. Fine.
+
+Put the same kid in the back seat, looking out of the window, and twenty minutes in they tell you about the friend who isn't talking to them anymore.
+
+## Why the car works
+
+Nobody is looking at anybody. There's no eye contact to hold, no face to read, no feeling of being questioned. You're both just looking at the road.
+
+For a lot of kids, that makes the hard thing easier to say. Side by side is safer than face to face.
+
+## Try this on the next drive
+
+Leave the screens and the music off for the first twenty minutes. Don't fill the quiet. Let it sit there for a bit.
+
+If nothing comes, try a question that isn't about school. If you could skip one day of the week forever, which one? What would you do with a whole day where you were in charge?
+
+Then listen more than you answer. If something big comes out, don't turn around. Keep your eyes on the road and say, tell me more.
+
+## The small truth
+
+The holidays are full of long drives. To the airport, to the grandparents, to the desert, home late with everyone tired.
+
+Those drives can be the most honest hours of the whole break. You don't have to plan them. You just have to leave a little quiet in them."""),
 ]
