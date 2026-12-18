@@ -792,4 +792,85 @@ Then listen more than you answer. If something big comes out, don't turn around.
 The holidays are full of long drives. To the airport, to the grandparents, to the desert, home late with everyone tired.
 
 Those drives can be the most honest hours of the whole break. You don't have to plan them. You just have to leave a little quiet in them."""),
+dict(slug="puzzle-gifts-for-kids-5-to-10", kind="list", date="2026-12-18", short="Puzzle gifts for kids",
+ title="Puzzle Gifts for Kids 5 to 10 Who Like to Figure Things Out",
+ desc="Ten puzzles, brain teasers and thinking games for kids who like a challenge, sorted by how they like to think, with the reason each one is here.",
+ body="""You know this kid. They don't want the answer. They want you to stop talking so they can find it.
+
+Puzzle gifts are lovely when the level is right and a dust collector when it isn't. Too easy and it's done before the paper is in the bin. Too hard and it goes in the drawer, along with their confidence.
+
+So these are sorted by how a kid likes to think, not just by age. Start with the one that sounds like yours.
+
+## For the youngest puzzler
+
+Shapes and maps, with pieces they can move, place and try again.
+
+[[magnetic-tangrams]]
+[[mapology]]
+
+## For the one who wants the next level
+
+One to slide, one to twist. Both start simple and then get properly tricky.
+
+[[super-slide]]
+[[speed-cube]]
+
+## For hands that can't sit still
+
+Thinking toys that feel like fidget toys. Small enough to live in the car door or a coat pocket.
+
+[[shashibo]]
+[[tic-tac-toe-bolt]]
+
+## For the kid who loves spotting and spelling
+
+Sharp eyes for one, quick words for the other.
+
+[[hidden-pictures]]
+[[bananagrams]]
+
+## For puzzling out loud, together
+
+When figuring it out is more fun with someone to argue with.
+
+[[shut-the-box]]
+[[train-of-thought]]
+
+One small thing to try: when they get stuck, don't show them. Ask, what have you tried so far? It buys them another five minutes, and the win stays theirs.
+
+Not sure between two? Pick the easier one. A kid who finishes a puzzle asks for the next one."""),
+
+dict(slug="back-to-school-after-winter-break", kind="note", date="2026-12-18",
+ title="Back to School After Winter Break: Start Two Nights Early",
+ desc="The first school morning back is hard because it starts the night before. Start two nights early, and keep the plan small.",
+ body="""The first school morning after a long break has a reputation. One shoe. A lunchbox that still has December in it. A kid who went to bed at ten all week and is now being asked to be cheerful at six.
+
+We treat it like a morning problem. It isn't, no? It's a bedtime problem that shows up in the morning.
+
+## Start two nights before
+
+Not a week. Nobody is giving up a week of holiday for this, and you shouldn't either.
+
+Just two nights. Bedtime moves a bit earlier on the first one, and a bit earlier again on the second. And wake them a little earlier on those mornings too, because a kid who slept till nine is not going to be sleepy by eight. (Neither are you.)
+
+## Do the boring checks while nobody is late
+
+Every good project has a dry run. This one takes ten minutes.
+
+- Open the school bag. All the way. Be brave.
+- Try on the shoes. Feet don't stop growing for the holidays.
+- Find the water bottle, and the lid, which will be somewhere else.
+- Ask them what they want in the lunchbox on day one. Let them win that one.
+
+## Let them miss the holiday
+
+They might be grumpy about going back. You might be too.
+
+You don't have to fix it or sell them on school. Try, I liked having you home. Then ask which day of the break they'd do again. It's a nicer last conversation of the holiday than, have you packed your bag?
+
+## The small truth
+
+The first morning back will probably still be a bit of a mess. That's fine. It's a first day, not a performance review.
+
+You're not aiming for perfect. You're aiming for two shoes."""),
 ]
