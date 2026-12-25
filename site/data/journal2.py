@@ -873,4 +873,82 @@ You don't have to fix it or sell them on school. Try, I liked having you home. T
 The first morning back will probably still be a bit of a mess. That's fine. It's a first day, not a performance review.
 
 You're not aiming for perfect. You're aiming for two shoes."""),
+dict(slug="last-week-of-winter-break-activities", kind="list", date="2026-12-25",
+ title="Things to Do With Kids in the Last Week of Winter Break",
+ desc="Ten screen-free things for the slow days between Christmas and school, sorted by the kind of day you're having, with the reason each one is here.",
+ body="""The last week of winter break has its own weather. The gifts are opened, the visitors have gone, and somebody is standing in the kitchen saying, there's nothing to do.
+
+There is plenty to do. There just isn't a plan. So here's a small one, sorted by the kind of day you're actually having.
+
+## For the morning that starts with "I'm bored"
+
+Something to open, something to crack, and a result before lunch.
+
+[[science-kit]]
+[[geodes]]
+
+## For an afternoon at the table
+
+Art that looks impressive on the fridge and doesn't need a sheet on the floor.
+
+[[airbrush]]
+[[paint-by-sticker]]
+
+## For the build that lasts all week
+
+Leave it out on a tray. Ten minutes here, an hour there, and by Friday it works.
+
+[[lego-spider]]
+[[pinball]]
+
+## For New Year's Eve at home
+
+Short rounds, loud rules, and nobody has to stay up till midnight to have fun.
+
+[[tapple]]
+[[five-crowns]]
+
+## For the last couple of days
+
+A little geography for a brain that's about to go back to school, and a few good questions for the dinner table.
+
+[[mapology]]
+[[tales-cards]]
+
+One small thing to try: put two of these on the table before anyone wakes up. Don't announce them. A thing that's just there gets picked up. A thing that's suggested gets negotiated.
+
+Not sure where to start? Start with the build. A project with a finish line makes a slow week feel like it went somewhere."""),
+
+dict(slug="thank-you-notes-without-the-fight", kind="note", date="2026-12-25",
+ title="Thank-You Notes Without the Fight: Keep Them to Three Lines",
+ desc="Thank-you notes go wrong when they become homework. Keep them short, do one a day, and let them say it their way.",
+ body="""Every year it goes the same way. The gifts are lovely. The thank-you notes are a hostage negotiation.
+
+We make it so big, no? A whole card, neat writing, a paragraph about how much they love the thing. Of course it becomes a fight. We turned gratitude into homework.
+
+## Three lines is enough
+
+One line for the gift. One line for what they'll do with it. One line for the person.
+
+Thank you for the puzzle. I'm going to do it with Dad on Sunday. I hope I see you soon.
+
+That's a real thank-you note. Grandparents don't want an essay. They want to know it landed.
+
+## One a day, not all at once
+
+Ten cards in one sitting is a punishment. One card after breakfast is a habit.
+
+Keep the cards and a pen in one spot, maybe by the fruit bowl. Do one together while the kettle boils. By the time school starts, they're done and nobody cried.
+
+## Let them say it their way
+
+A drawing of the gift counts. A voice note counts. A photo of them holding it, with three words written on the back, counts. The handwriting can be wobbly and the spelling creative.
+
+The point isn't the card. The point is that they stop and think about the person who thought about them.
+
+## The small truth
+
+You'll be tempted to fix it. The crooked line, the missing letter, the drawing that's mostly scribble.
+
+Leave it. The person opening it will love the wobbly one more. And your kid will learn the thing you actually wanted to teach: saying thank you is easy, and it's worth doing."""),
 ]
