@@ -259,7 +259,8 @@
   "url": "https://momtriedthese.com/shortlist/",
   "description": "Five gifts for every age from 6 to 10 that still get played with in January, and the reason each one is on the list. Eight pages, free to download. A free guide from Mom Tried These.",
   "wave": 3,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "shortlist-january-test",
@@ -281,7 +282,8 @@
   "url": "https://momtriedthese.com/shortlist/",
   "description": "One question to ask about every gift, and the four-gift rule that keeps the pile small. Free guide with five picks per age, 6 to 10. A free guide from Mom Tried These.",
   "wave": 3,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "gifts-10",
@@ -459,7 +461,8 @@
   "url": "https://momtriedthese.com/gifts/christmas/",
   "description": "Gifts that keep hands busy instead of thumbs: circuits they wire themselves, tiles they build with for years, and art kits that come with everything in the box. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 2,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "mc-off-screen",
@@ -503,7 +506,8 @@
   "url": "https://momtriedthese.com/gifts/christmas/#stocking",
   "description": "Fidgets, puzzles and pocket games that get used on car rides and waiting rooms long after Christmas. Each one picked for a reason, not to fill space. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 2,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "craft-kits",
@@ -545,7 +549,8 @@
   "url": "https://momtriedthese.com/gifts/christmas/#tree",
   "description": "Wimpy Kid and a seek-and-find book with a thousand things to spot: the kind of books that turn \"I hate reading\" into \"one more page\". For kids 6 to 10. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 2,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "mc-lunchbox-bought",
@@ -608,7 +613,8 @@
   "url": "https://momtriedthese.com/gifts/christmas/#tree",
   "description": "If there's one proper gift under the tree, make it one that grows with them: LEGO, robot kits and a camera that is theirs. Picked for kids 6 to 10. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 2,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "lunch-gear",
@@ -652,7 +658,8 @@
   "url": "https://momtriedthese.com/collections/game-night/",
   "description": "Pocket-sized games that turn into the after-dinner ritual. Quick rules, fair for a 6 year old, still fun for the adults. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 2,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "too-hot-playdates",
@@ -781,7 +788,8 @@
   "url": "https://momtriedthese.com/journal/stocking-stuffers-for-kids/",
   "description": "Small stocking stuffers for kids 6 to 10 that still get played with after Christmas: squishy fidgets, pocket games, brain teasers and quiet art, each with the reason it's on the list. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 3,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "stocking-brain-teasers",
@@ -803,7 +811,8 @@
   "url": "https://momtriedthese.com/journal/stocking-stuffers-for-kids/",
   "description": "Brain teaser stocking stuffers for kids 6 to 10: a speed cube, a handheld tic-tac-toe, a travel dice game and a card game that fits a pocket. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 3,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "stocking-quiet-making",
@@ -847,7 +856,8 @@
   "url": "https://momtriedthese.com/shortlist/",
   "description": "A free printable Christmas gift shortlist for kids 6 to 10: five picks for every age, the reason each one is there, and two rules that stop the January pile. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 3,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "mc-reader-and-builder",
@@ -957,7 +967,8 @@
   "url": "https://momtriedthese.com/collections/travel-day/",
   "description": "What to pack for a holiday flight or road trip with kids: a writing tablet, washable markers, a magnetic puzzle book and a back-seat tablet holder. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 3,
-  "status": "queued"
+  "status": "parked",
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "kid-tech-quiet-ears",
@@ -1049,9 +1060,10 @@
   "url": "https://momtriedthese.com/journal/make-room-before-the-gifts-arrive/",
   "description": "A gentle way to clear toys with your kids before Christmas: one box, one question, and letting them choose what is ready for a new kid. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 4,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "shortlist-pickup-line",
@@ -1073,9 +1085,10 @@
   "url": "https://momtriedthese.com/shortlist/",
   "description": "A free Christmas gift shortlist for kids 6 to 10: five gifts for every age, the reason each one is there, and two rules that keep the pile small. Made to read on your phone. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 4,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "mc-play-outside",
@@ -1121,9 +1134,10 @@
   "url": "https://momtriedthese.com/journal/stocking-stuffers-for-kids/",
   "description": "Pocket-size stocking stuffers for kids 6 to 10: a squishy fidget cube, sticky throw balls, a card game for the restaurant table and a travel dice game. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 4,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "wf-worth-waiting",
@@ -1145,9 +1159,10 @@
   "url": "https://momtriedthese.com/journal/white-friday-black-friday-screen-free-gifts/",
   "description": "The bigger screen-free gifts worth adding to your White Friday and Black Friday list: a 3D pen, a coding robot, a hydraulic robotic hand and a magnetic puzzle box. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 4,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "gifts-8-makers",
@@ -1289,9 +1304,10 @@
   "url": "https://momtriedthese.com/journal/let-them-choose-a-gift-for-someone-else/",
   "description": "A simple way to teach kids generosity at Christmas: let them choose, budget for, wrap and hand over one gift for a teacher, grandparent or friend. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 5,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "shortlist-print-tonight",
@@ -1313,9 +1329,10 @@
   "url": "https://momtriedthese.com/shortlist/",
   "description": "A free Christmas gift shortlist for kids 6 to 10: five gift ideas for every age, the reason each one is there, and two rules that stop the January pile. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 5,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "gifts-6-do-it-myself",
@@ -1409,9 +1426,10 @@
   "url": "https://momtriedthese.com/journal/stocking-stuffers-for-kids/",
   "description": "Small stocking stuffer ideas for kids: a squishy cube, a smooth magnetic speed cube, a word game in a zip pouch and a handheld tic-tac-toe with a twist. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 5,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "travel-winter-break",
@@ -1481,9 +1499,10 @@
   "url": "https://momtriedthese.com/journal/family-games-for-christmas-day/",
   "description": "Family games for Christmas Day with kids 6 to 10: Spot It, Taco Cat Goat Cheese Pizza, Jenga and Bananagrams. Short rounds, easy rules, and every one can be won by a kid. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 6,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "games-afternoon-slump",
@@ -1505,9 +1524,10 @@
   "url": "https://momtriedthese.com/journal/family-games-for-christmas-day/",
   "description": "A family game is the Christmas gift that brings everyone back to the table. Exploding Kittens, Train of Thought, Flip 7 and Hues and Cues, for kids 6 to 10 and the grown-ups. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 6,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "empty-december-weekend",
@@ -1529,9 +1549,10 @@
   "url": "https://momtriedthese.com/journal/leave-one-december-weekend-empty/",
   "description": "A slow weekend with kids in December: block one weekend before the calendar fills, and let them decide what nothing looks like. Forts, paint, a film and no plans. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 6,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "shortlist-before-december",
@@ -1553,9 +1574,10 @@
   "url": "https://momtriedthese.com/shortlist/",
   "description": "A free printable Christmas gift shortlist for kids 6 to 10: five picks per age, with the reason each one is there. One email, no daily deals. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 6,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "gifts-7-just-hard-enough",
@@ -1649,9 +1671,10 @@
   "url": "https://momtriedthese.com/collections/minecraft-kid/",
   "description": "Minecraft Christmas gifts for kids 6 to 10 that get them off the screen: LEGO Minecraft sets, a Creeper plush and a Minecraft torch light for the bedroom. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 6,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "stocking-table-games",
@@ -1673,9 +1696,10 @@
   "url": "https://momtriedthese.com/journal/stocking-stuffers-for-kids/",
   "description": "Stocking stuffer ideas for kids 6 to 10 that get played with the same day: UNO, Spot It, a travel Shut the Box and a NeeDoh cube for busy hands. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 6,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "travel-xmas-flight",
@@ -1697,9 +1721,10 @@
   "url": "https://momtriedthese.com/collections/travel-day/",
   "description": "What to pack for a Christmas flight with kids: a handheld tic-tac-toe game, a wipe-clean drawing tablet, mess-free Wikki Stix and packing cubes. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 6,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "art-gifts-big-wow",
@@ -1769,9 +1794,10 @@
   "url": "https://momtriedthese.com/journal/open-one-gift-at-a-time/",
   "description": "A simple Christmas morning idea for families: open one gift at a time, everyone watches, and the morning lasts longer than the wrapping paper. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 7,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "shortlist-three-weeks",
@@ -1793,9 +1819,10 @@
   "url": "https://momtriedthese.com/shortlist/",
   "description": "A free one-page Christmas gift shortlist: five picks for every age from 6 to 10, with the reason each one made the list. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 7,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "gifts-5-on-their-own",
@@ -1889,9 +1916,10 @@
   "url": "https://momtriedthese.com/journal/stocking-stuffers-for-kids/",
   "description": "Stocking stuffers for kids 6 to 10 that don't end up in the bin: NeeDoh Teenies, Crayola Globbles, stubby washable markers and Wikki Stix. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 7,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "travel-road-trip-break",
@@ -1937,9 +1965,10 @@
   "url": "https://momtriedthese.com/collections/kid-tech/",
   "description": "Kid-safe tech gifts with no browser and no ads: a KidiZoom smartwatch, a ready-to-rise clock, volume-capped noise cancelling headphones and ear muffs. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 7,
-  "status": "queued",
+  "status": "parked",
   "pin_id": null,
-  "published": null
+  "published": null,
+  "parked_reason": "Christmas 2026 season over (parked 25 Dec); re-queue from Oct 2027"
  },
  {
   "id": "travel-flight-quiet",
@@ -2417,6 +2446,246 @@
   "url": "https://momtriedthese.com/collections/quiet-hour/",
   "description": "After-school quiet time for kids: Paint by Sticker, glow rock painting, a hidden pictures book and a marker airbrush. Calm things they can do at the table on their own. Picked by Mom Tried These. Affiliate links on the page.",
   "wave": 9,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "winter-break-last-week",
+  "board": "Screen-Free Activities for Kids",
+  "link": "/journal/last-week-of-winter-break-activities/",
+  "k": "Winter break",
+  "t": "Things to do in the last week of winter break",
+  "s": "Ten screen-free ideas for the slow days before school.",
+  "img": [
+   "science-kit",
+   "geodes",
+   "lego-spider",
+   "pinball"
+  ],
+  "title": "Things to Do With Kids in the Last Week of Winter Break",
+  "desc": "Screen-free things to do with kids in the last week of winter break: a science kit, geodes to crack, a LEGO build that lasts all week and a DIY pinball machine.",
+  "board_id": "1123507506982250601",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/winter-break-last-week.jpg",
+  "url": "https://momtriedthese.com/journal/last-week-of-winter-break-activities/",
+  "description": "Screen-free things to do with kids in the last week of winter break: a science kit, geodes to crack, a LEGO build that lasts all week and a DIY pinball machine. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "nye-games-kids-home",
+  "board": "Playdate Ideas and Family Games",
+  "link": "/journal/last-week-of-winter-break-activities/",
+  "k": "New Year's Eve at home",
+  "t": "New Year's Eve games for kids at home",
+  "s": "Short rounds, loud rules, no need to stay up till midnight.",
+  "img": [
+   "tapple",
+   "five-crowns",
+   "mapology",
+   "tales-cards"
+  ],
+  "title": "New Year's Eve Games for Kids at Home",
+  "desc": "New Year's Eve at home with kids: Tapple, Five Crowns, a world map puzzle and family conversation cards. Short, loud rounds the whole table can play.",
+  "board_id": "1123507506982250795",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/nye-games-kids-home.jpg",
+  "url": "https://momtriedthese.com/journal/last-week-of-winter-break-activities/",
+  "description": "New Year's Eve at home with kids: Tapple, Five Crowns, a world map puzzle and family conversation cards. Short, loud rounds the whole table can play. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "thank-you-notes-three-lines",
+  "board": "Christmas Gifts for Kids",
+  "link": "/journal/thank-you-notes-without-the-fight/",
+  "k": "After Christmas",
+  "t": "Thank-you notes kids will actually write",
+  "s": "Three lines, one a day, and let them say it their way.",
+  "img": [
+   "funcils",
+   "pip-squeaks",
+   "paint-by-sticker",
+   "foil-fun"
+  ],
+  "title": "Thank-You Notes for Kids Without the Fight",
+  "desc": "An easy way to do thank-you notes with kids after Christmas: three lines each, one card a day, and drawings or voice notes count too.",
+  "board_id": "1123507506982411176",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/thank-you-notes-three-lines.jpg",
+  "url": "https://momtriedthese.com/journal/thank-you-notes-without-the-fight/",
+  "description": "An easy way to do thank-you notes with kids after Christmas: three lines each, one card a day, and drawings or voice notes count too. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "gifts-6-birthday",
+  "board": "Screen-Free Activities for Kids",
+  "link": "/journal/gifts-for-6-year-olds/",
+  "k": "Gifts for age 6",
+  "t": "Birthday gifts for a 6 year old who wants to do it alone",
+  "s": "Build it, make it, win the game. No grown-up needed.",
+  "img": [
+   "lego-shuttle",
+   "magnetic-tiles",
+   "suncatcher",
+   "spot-it"
+  ],
+  "title": "Birthday Gifts for 6 Year Olds They Can Do Alone",
+  "desc": "Birthday gifts for 6 year olds: a LEGO 3-in-1 Space Shuttle, magnetic tiles, a window suncatcher kit and Spot It. Easy to start and finish without an adult.",
+  "board_id": "1123507506982250601",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/gifts-6-birthday.jpg",
+  "url": "https://momtriedthese.com/journal/gifts-for-6-year-olds/",
+  "description": "Birthday gifts for 6 year olds: a LEGO 3-in-1 Space Shuttle, magnetic tiles, a window suncatcher kit and Spot It. Easy to start and finish without an adult. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "gifts-8-birthday",
+  "board": "Screen-Free Activities for Kids",
+  "link": "/journal/gifts-for-8-year-olds/",
+  "k": "Gifts for age 8",
+  "t": "Birthday gifts for an 8 year old, no screen",
+  "s": "Real circuits, moving builds and a game they can win.",
+  "img": [
+   "snap-circuits",
+   "gear-bots",
+   "exploding-kittens",
+   "8bit-warrior"
+  ],
+  "title": "Birthday Gifts for 8 Year Olds Without a Screen",
+  "desc": "Birthday gifts for 8 year olds: Snap Circuits Jr., Klutz LEGO Gear Bots, Exploding Kittens and Diary of an 8-Bit Warrior. Real projects and a game they can win.",
+  "board_id": "1123507506982250601",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/gifts-8-birthday.jpg",
+  "url": "https://momtriedthese.com/journal/gifts-for-8-year-olds/",
+  "description": "Birthday gifts for 8 year olds: Snap Circuits Jr., Klutz LEGO Gear Bots, Exploding Kittens and Diary of an 8-Bit Warrior. Real projects and a game they can win. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "gifts-10-birthday",
+  "board": "Screen-Free Activities for Kids",
+  "link": "/journal/gifts-for-10-year-olds/",
+  "k": "Gifts for age 10",
+  "t": "Birthday gifts for a 10 year old, no screen",
+  "s": "Build a pinball machine, run a magic lab, win game night.",
+  "img": [
+   "pinball",
+   "magic-chemistry",
+   "hues-cues",
+   "solar-robot"
+  ],
+  "title": "Birthday Gifts for 10 Year Olds Who Are Hard to Buy For",
+  "desc": "Birthday gifts for 10 year olds: a DIY pinball machine, a magic chemistry set, Hues and Cues and a 12-in-1 solar robot kit. Proper challenges, no screen.",
+  "board_id": "1123507506982250601",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/gifts-10-birthday.jpg",
+  "url": "https://momtriedthese.com/journal/gifts-for-10-year-olds/",
+  "description": "Birthday gifts for 10 year olds: a DIY pinball machine, a magic chemistry set, Hues and Cues and a 12-in-1 solar robot kit. Proper challenges, no screen. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "mc-christmas-money",
+  "board": "Minecraft Gift Ideas",
+  "link": "/collections/minecraft-kid/",
+  "k": "Minecraft fans",
+  "t": "Minecraft things to buy with Christmas money",
+  "s": "Small builds, a soft Creeper and a torch they can pick themselves.",
+  "img": [
+   "lego-chicken-jockey",
+   "creeper-plush",
+   "lego-pig-house",
+   "minecraft-torch"
+  ],
+  "title": "Minecraft Things to Buy With Christmas Money",
+  "desc": "Minecraft ideas for kids spending their Christmas money: the LEGO Chicken Jockey, a Creeper plush, the LEGO Baby Pig House and a light-up torch.",
+  "board_id": "1123507506982411178",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/mc-christmas-money.jpg",
+  "url": "https://momtriedthese.com/collections/minecraft-kid/",
+  "description": "Minecraft ideas for kids spending their Christmas money: the LEGO Chicken Jockey, a Creeper plush, the LEGO Baby Pig House and a light-up torch. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "travel-flying-home",
+  "board": "Travel with Kids",
+  "link": "/collections/travel-day/",
+  "k": "After the holidays",
+  "t": "Flying home after the holidays with kids",
+  "s": "Pack the extras flat, weigh the bags, keep track of them.",
+  "img": [
+   "vacuum-bags",
+   "luggage-scale",
+   "tile",
+   "sleep-mask"
+  ],
+  "title": "Flying Home After the Holidays With Kids",
+  "desc": "Flying home after the holidays with kids: vacuum bags for the extra gifts, a luggage scale, a Tile tracker for the checked bags and a sleep mask for the night flight.",
+  "board_id": "1123507506982250774",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/travel-flying-home.jpg",
+  "url": "https://momtriedthese.com/collections/travel-day/",
+  "description": "Flying home after the holidays with kids: vacuum bags for the extra gifts, a luggage scale, a Tile tracker for the checked bags and a sleep mask for the night flight. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "lunchbox-first-day-back",
+  "board": "Kids Lunchbox Ideas",
+  "link": "/collections/lunchbox/",
+  "k": "First day back",
+  "t": "A lunchbox they are proud to open",
+  "s": "Fun to carry, easy to wash, and nothing leaks.",
+  "img": [
+   "smiggle-minecraft-lunch",
+   "zak-creeper",
+   "munchkin-bento",
+   "bentgo-bottle"
+  ],
+  "title": "Kids Lunchboxes for the First Day Back at School",
+  "desc": "Lunchbox ideas for the first day back after winter break: a Smiggle Minecraft lunchbox, a Creeper container, a Munchkin bento and a Bentgo kids bottle.",
+  "board_id": "1123507506982250791",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/lunchbox-first-day-back.jpg",
+  "url": "https://momtriedthese.com/collections/lunchbox/",
+  "description": "Lunchbox ideas for the first day back after winter break: a Smiggle Minecraft lunchbox, a Creeper container, a Munchkin bento and a Bentgo kids bottle. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
+  "status": "queued",
+  "pin_id": null,
+  "published": null
+ },
+ {
+  "id": "kid-tech-new-term",
+  "board": "Kid-Safe Tech",
+  "link": "/collections/kid-tech/",
+  "k": "Back to school",
+  "t": "Kid-safe tech for the new term",
+  "s": "Headphones with a volume cap, a watch with no internet.",
+  "img": [
+   "jbl-junior",
+   "iclever",
+   "kidizoom",
+   "minecraft-watch"
+  ],
+  "title": "Kid-Safe Tech for Back to School",
+  "desc": "Kid-safe tech for the new school term: volume-limited kids headphones and smartwatches with a camera and games but no internet.",
+  "board_id": "1123507506982250785",
+  "image_url": "https://raw.githubusercontent.com/aarticshekar/momtriedthese-site/factory/site/static/pins/kid-tech-new-term.jpg",
+  "url": "https://momtriedthese.com/collections/kid-tech/",
+  "description": "Kid-safe tech for the new school term: volume-limited kids headphones and smartwatches with a camera and games but no internet. Picked by Mom Tried These. Affiliate links on the page.",
+  "wave": 10,
   "status": "queued",
   "pin_id": null,
   "published": null
