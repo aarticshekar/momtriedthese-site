@@ -951,4 +951,82 @@ The point isn't the card. The point is that they stop and think about the person
 You'll be tempted to fix it. The crooked line, the missing letter, the drawing that's mostly scribble.
 
 Leave it. The person opening it will love the wobbly one more. And your kid will learn the thing you actually wanted to teach: saying thank you is easy, and it's worth doing."""),
+dict(slug="classmate-birthday-party-gifts", kind="list", date="2027-01-01", short="Classmate party gifts",
+ title="What to Bring to a Classmate's Birthday Party: Easy Gifts for Kids 5 to 10",
+ desc="Ten small, safe-bet gifts for the birthday of a classmate you barely know, sorted by the kind of kid, with the reason each one is here.",
+ body="""The new term starts, and so do the invitations. A name you half know, a Saturday at 4, and a gift you need by Friday.
+
+You don't know this child. You don't know what they already have. So you want something that works for almost any kid, doesn't need batteries or a parent's afternoon, and won't be a duplicate of the thing everyone else brings.
+
+Here's the short list, sorted by the kind of kid, because the invitation usually tells you a little.
+
+## For the 5 and 6 year olds
+
+Art that looks impressive and doesn't end in a sink full of paint. A parent will thank you quietly.
+
+[[aqua-puffs]]
+[[foil-fun]]
+
+## For the kid who likes a game
+
+Quick rules, short rounds, and the whole family can play it the same evening.
+
+[[taco-cat]]
+[[flip-7]]
+
+## For the one who likes to make things
+
+Something to finish and show off, with everything in the box.
+
+[[paint-by-sticker]]
+[[rock-painting]]
+
+## For the fidgety one
+
+Small enough for a pencil case, satisfying enough to keep.
+
+[[shashibo]]
+[[needoh-cube]]
+
+## For the reader
+
+Books are the safest bet of all. Pick a series, because if they like the first one, you've given them the next five too.
+
+[[woodsword]]
+[[dog-man-15]]
+
+One small thing to try: buy two or three of these in January and keep them in a cupboard with a roll of paper. The next invitation becomes a ten-second job instead of a Friday night panic.
+
+And let your kid write the card. Three words and a drawing is plenty. That's the part the birthday child actually looks at."""),
+
+dict(slug="ask-what-they-want-to-get-better-at", kind="note", date="2027-01-01",
+ title="Skip the Resolutions. Ask What They Want to Get Better At",
+ desc="Kids don't need a list of resolutions in January. One question, asked once and then left alone, does more.",
+ body="""January comes with a lot of advice about new habits. For us, and somehow for the kids too. Read more, screens less, tidy room, nicer to your brother.
+
+That's our list, no? Not theirs. And a list someone else writes for you is a list you quietly ignore by the 15th.
+
+## Ask one question instead
+
+At dinner, or in the car, or while they're half asleep: "What's one thing you want to get better at this year?"
+
+Then stop talking. Let it sit. The first answer might be silly. Let that be fine too.
+
+## Their answer will surprise you
+
+It might be cartwheels. It might be a level in a game, or drawing horses, or not getting nervous when the teacher asks a question. It might be something you had no idea they were worried about.
+
+Whatever it is, it's real, because they chose it. That's the whole trick. Nobody has to be reminded to work on something they picked.
+
+## Then help, a little
+
+Ask what would help. Maybe it's ten minutes on a Sunday. Maybe it's you watching and saying nothing. Maybe it's a video, a library book or a friend who already knows how.
+
+Write it down somewhere small. A sticky note inside a cupboard door is enough. No chart, no stars, no progress report.
+
+## The small truth
+
+You'll want to add a few of your own. The reading, the tidy room.
+
+Hold off, just for January. Let them have one goal that's completely theirs and see how it goes. A child who learns they can pick something and get better at it has learned the thing that every resolution is really about."""),
 ]
