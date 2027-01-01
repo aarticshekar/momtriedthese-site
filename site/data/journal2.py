@@ -992,7 +992,7 @@ Small enough for a pencil case, satisfying enough to keep.
 
 Books are the safest bet of all. Pick a series, because if they like the first one, you've given them the next five too.
 
-[[woodsword]]
+[[8bit-warrior]]
 [[dog-man-15]]
 
 One small thing to try: buy two or three of these in January and keep them in a cupboard with a roll of paper. The next invitation becomes a ten-second job instead of a Friday night panic.
